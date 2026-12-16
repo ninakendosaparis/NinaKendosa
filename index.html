@@ -1,10 +1,115 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="fr">
 <head>
-    <title>Nina Kendosa</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nina Kendosa, maison parisienne depuis 2002. Retrouvez nos boutiques à Paris.">
+<link rel="icon" href="images/logo.svg">
+<title>Nina Kendosa, Paris</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@300;400;500&amp;display=swap">
+<style>
+body{margin:0;background:#F4EEE4}
+a{color:#2E2A25}a:hover{color:#9A5232}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
+@keyframes kbz{from{transform:scale(1.6)}to{transform:scale(1.7) translate(-1%,-1%)}}
+@keyframes defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.defile:hover{animation-play-state:paused !important}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
+<div style="background: #F4EEE4; color: #2E2A25; font-family: 'Jost', sans-serif; font-weight: 300">
+<header style="border-bottom: 1px solid #DDD2C1; padding: 28px max(24px, calc((100% - 1152px) / 2)); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px">
+<a href="#top" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; line-height: 1"><img src="images/logo.svg" alt="Nina Kendosa Paris" style="width: 220px; height: auto; display: block"></a>
+<nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 40px; font-size: 12px; letter-spacing: 3px; text-transform: uppercase">
+<a href="#boutiques" style="text-decoration: none; padding: 8px 0"><span data-t="nav1">Nos boutiques</span></a>
+<a href="#maison" style="text-decoration: none; padding: 8px 0"><span data-t="nav2">Nina Kendosa</span></a>
+<div role="group" aria-label="Langue / Language" style="display: flex; align-items: center; gap: 2px; color: #6B6157"><button type="button" id="btn-fr" aria-pressed="true" style="font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 0; padding: 12px 6px; min-width: 44px; cursor: pointer; color: #9A5232; text-decoration: underline; text-underline-offset: 6px">FR</button><span aria-hidden="true">/</span><button type="button" id="btn-en" aria-pressed="false" style="font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 0; padding: 12px 6px; min-width: 44px; cursor: pointer; color: #6B6157; text-decoration: none; text-underline-offset: 6px">EN</button></div>
+</nav>
+</header>
 
-Nina Kendosa Webpage
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 120px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; color: #6B6157"><span data-t="eyebrow">Paris, depuis 2002</span></p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(44px, 5.6vw, 76px); line-height: 1.02"><span data-t="h1a">Une maison parisienne,</span> <em style="font-style: italic; color: #9A5232"><span data-t="h1b">pour toutes les femmes.</span></em></h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.7; max-width: 460px"><span data-t="sub">Des coupes fluides et des matières naturelles, pour une mode pensée pour durer.</span></p>
+<a href="#boutiques" style="align-self: flex-start; text-decoration: none; background: #9A5232; color: #F7F1E8; padding: 18px 36px; font-size: 13px; letter-spacing: 3px; text-transform: uppercase"><span data-t="cta">Trouver une boutique</span></a>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; height: 640px; position: relative; overflow: hidden; background: #E4D9C7">
+<img class="slide" src="images/boutique-entree.jpg" alt="Entrée d&#x27;une boutique Nina Kendosa" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 1; transition: opacity 1.6s ease"><img class="slide" src="images/mailles-rayees.jpg" alt="Mailles rayées et kaki devant un rideau de velours rose" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; transition: opacity 1.6s ease"><img class="slide" src="images/logo-dore.jpg" alt="Logo Nina Kendosa doré sur mur bleu nuit, boutique en arrière-plan" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; opacity: 0; transition: opacity 1.6s ease"><img class="slide" src="images/lin-bleu.jpg" alt="Lin bleu et blanc sur portant" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0; transition: opacity 1.6s ease">
+</div>
+</section>
+<section id="boutiques" style="background: #EBE2D4">
+<div style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 64px">
+<div style="display: flex; flex-direction: column; gap: 16px; align-items: center; text-align: center">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(40px, 4.5vw, 60px)"><span data-t="nav1">Nos boutiques</span></h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Rambuteau</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">3 rue Rambuteau<br>75004 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=3+rue+Rambuteau+75004+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Turenne</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">35 rue de Turenne<br>75004 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=35+rue+de+Turenne+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Saint Louis</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">77 rue Saint-Louis en l'Île<br>75004 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=77+rue+Saint-Louis+en+l%27Ile+75004+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Mouffetard</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">87 rue Mouffetard<br>75005 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=87+rue+Mouffetard+75005+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Buci</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">24 rue de Buci<br>75006 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=24+rue+de+Buci+75006+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Havre</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">11 rue du Havre<br>75008 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=11+rue+du+Havre+75008+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Chaussée d'Antin</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">58 rue de la Chaussée d'Antin<br>75009 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=58+rue+de+la+Chaussee+d%27Antin+75009+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div style="background: #FBF8F2; border: 1px solid #E0D5C3; padding: 52px 24px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px"><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.1">Montmartre</h3><span aria-hidden="true" style="display: block; width: 28px; height: 1px; background: #9A5232; margin: 10px 0 6px"></span><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A433B">10 rue de Steinkerque<br>75018 Paris</p><a href="https://www.google.com/maps/search/?api=1&amp;query=10+rue+de+Steinkerque+75018+Paris" style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-top: 12px; padding: 12px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; border-bottom: 1px solid #2E2A25"><span data-t="route">Itinéraire</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+</div>
+</section>
+
+<section aria-label="Défilé d'images" style="padding: 120px 0 0; overflow: hidden">
+<div class="defile" style="display: flex; gap: 16px; width: max-content; animation: defile 45s linear infinite">
+<img src="images/commode.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none"><img src="images/foulards.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none"><img src="images/portants-velours.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none"><img src="images/lin-rose.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none"><img src="images/saint-louis-vitrine.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none"><img src="images/miroir.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none"><img src="images/chaussee-dantin.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none"><img src="images/saint-louis-angle.jpg" alt="" style="width: 280px; height: 350px; object-fit: cover; display: block; flex: none">
+</div>
+</section>
+<section id="maison">
+<div style="max-width: 1200px; margin: 0 auto; padding: 128px 24px 80px; display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-wrap: wrap; gap: 56px">
+<h2 style="flex: 1 1 300px; margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(40px, 4.5vw, 60px); line-height: 1.05">Nina Kendosa</h2>
+<div style="flex: 2 1 520px; display: flex; flex-direction: column; gap: 20px; font-size: 17px; line-height: 1.8">
+<p style="margin: 0"><span data-t="about1">Nina Kendosa naît à Paris en 2002. Un an plus tard, une première boutique ouvre ses portes rue Mouffetard. Le nom garde une part de secret : Kendosa est l&#x27;anagramme des prénoms de trois personnes chères à Nina.</span></p>
+<p style="margin: 0"><span data-t="about2">Depuis, la maison dessine une mode féminine pensée pour durer. Des coupes amples en taille unique, qui accompagnent chaque silhouette sans jamais la contraindre.</span></p>
+</div>
+</div>
+<figure style="margin: 0; border-top: 1px solid #CDBFA9; padding-top: 72px; display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center">
+<blockquote style="margin: 0; max-width: 880px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.3; color: #2E2A25"><span data-t="q1">“Nina Kendosa n’a pas seulement été pensée pour une femme mais pour </span><span style="letter-spacing: 1px"><span data-t="q2">TOUTES</span></span><span data-t="q3"> les femmes.”</span></blockquote>
+<figcaption><img src="images/signature.png" alt="Signature de Nina Kendosa" style="width: 240px; height: auto; display: block"></figcaption>
+</figure>
+</div>
+</section>
+
+<footer id="suivre" style="background: #9A5232; color: #F7F1E8">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="images/logo-clair.svg" alt="Nina Kendosa Paris" style="width: 180px; height: auto; display: block; margin-bottom: 8px">
+<p style="margin: 0; font-size: 14px"><span data-t="contact">Contact : service.client@ninakendosa.com</span></p>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 20px; text-align: right">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 32px"><span data-t="bye">À très vite, en boutique.</span></p>
+<nav aria-label="Réseaux sociaux" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 13px; letter-spacing: 2px; text-transform: uppercase">
+<a href="https://www.instagram.com/ninakendosa" style="color: #F7F1E8; text-decoration: none">Instagram</a>
+<a href="https://www.facebook.com/ninakendosaparis" style="color: #F7F1E8; text-decoration: none">Facebook</a>
+</nav>
+</div>
+</div>
+</footer>
+</div>
+<script>
+(function(){
+var T={"fr": {"nav1": "Nos boutiques", "nav2": "Nina Kendosa", "nav3": "Nous suivre", "eyebrow": "Paris, depuis 2002", "h1a": "Une maison parisienne,", "h1b": "pour toutes les femmes.", "sub": "Des coupes fluides et des matières naturelles, pour une mode pensée pour durer.", "cta": "Trouver une boutique", "storesSub": "Huit adresses à Paris. Poussez la porte.", "route": "Itinéraire", "about1": "Nina Kendosa naît à Paris en 2002. Un an plus tard, une première boutique ouvre ses portes rue Mouffetard. Le nom garde une part de secret : Kendosa est l'anagramme des prénoms de trois personnes chères à Nina.", "about2": "Depuis, la maison dessine une mode féminine pensée pour durer. Des coupes amples en taille unique, qui accompagnent chaque silhouette sans jamais la contraindre.", "q1": "“Nina Kendosa n’a pas seulement été pensée pour une femme mais pour ", "q2": "TOUTES", "q3": " les femmes.”", "bye": "À très vite, en boutique.", "contact": "Contact : service.client@ninakendosa.com"}, "en": {"nav1": "Our stores", "nav2": "Nina Kendosa", "nav3": "Follow us", "eyebrow": "Paris, since 2002", "h1a": "A Parisian house,", "h1b": "for all women.", "sub": "Relaxed cuts and natural materials, for fashion made to last.", "cta": "Find a store", "storesSub": "Eight addresses in Paris. Step inside.", "route": "Directions", "about1": "Nina Kendosa was born in Paris in 2002. A year later, the first store opened on rue Mouffetard. The name holds a little secret: Kendosa is an anagram of the first names of three people dear to Nina.", "about2": "Since then, the house has designed women’s fashion made to last. Relaxed, one-size pieces that move with every body, never against it.", "q1": "“Nina Kendosa was not designed for one woman, but for ", "q2": "ALL", "q3": " women.”", "bye": "See you in store. À bientôt!", "contact": "Contact: service.client@ninakendosa.com"}};
+var band=document.querySelector('.defile');Array.prototype.slice.call(band.children).forEach(function(n){band.appendChild(n.cloneNode(true));});
+var slides=document.querySelectorAll('.slide'),i=0;
+setInterval(function(){slides[i].style.opacity=0;i=(i+1)%slides.length;slides[i].style.opacity=1;},4000);
+function setLang(l){
+document.documentElement.lang=l;
+document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=T[l][e.getAttribute('data-t')];});
+[['fr','btn-fr'],['en','btn-en']].forEach(function(p){var b=document.getElementById(p[1]),on=p[0]===l;b.setAttribute('aria-pressed',on);b.style.color=on?'#9A5232':'#6B6157';b.style.textDecoration=on?'underline':'none';});
+}
+document.getElementById('btn-fr').onclick=function(){setLang('fr')};
+document.getElementById('btn-en').onclick=function(){setLang('en')};
+})();
+</script>
 </body>
 </html>
