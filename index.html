@@ -16,19 +16,32 @@ a{color:#2E2A25}a:hover{color:#9A5232}
 @keyframes defile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .defile:hover{animation-play-state:paused !important}
 @media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+@media (max-width: 640px) {
+  .site-header {
+    flex-direction: column;
+    justify-content: center !important;
+    align-items: center;
+    gap: 12px !important;
+  }
+  .site-header .nav-link {
+    display: none;
+  }
+}
+  
 </style>
 <style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
 <div style="background: #F4EEE4; color: #2E2A25; font-family: 'Jost', sans-serif; font-weight: 300">
-<header style="border-bottom: 1px solid #DDD2C1; padding: 28px max(24px, calc((100% - 1152px) / 2)); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px">
+<header class="site-header" style="border-bottom: 1px solid #DDD2C1; padding: 28px max(24px, calc((100% - 1152px) / 2)); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px">
 <a href="#top" style="text-decoration: none; display: flex; flex-direction: column; align-items: center; line-height: 1"><img src="images/logo.svg" alt="Nina Kendosa Paris" style="width: 220px; height: auto; display: block"></a>
 <nav aria-label="Navigation" style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 40px; font-size: 12px; letter-spacing: 3px; text-transform: uppercase">
-<a href="#boutiques" style="text-decoration: none; padding: 8px 0"><span data-t="nav1">Nos boutiques</span></a>
-<a href="#maison" style="text-decoration: none; padding: 8px 0"><span data-t="nav2">Nina Kendosa</span></a>
+<a class="nav-link" href="#boutiques" style="text-decoration: none; padding: 8px 0"><span data-t="nav1">Nos boutiques</span></a>
+<a class="nav-link" href="#maison" style="text-decoration: none; padding: 8px 0"><span data-t="nav2">Nina Kendosa</span></a>
 <div role="group" aria-label="Langue / Language" style="display: flex; align-items: center; gap: 2px; color: #6B6157"><button type="button" id="btn-fr" aria-pressed="true" style="font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 0; padding: 12px 6px; min-width: 44px; cursor: pointer; color: #9A5232; text-decoration: underline; text-underline-offset: 6px">FR</button><span aria-hidden="true">/</span><button type="button" id="btn-en" aria-pressed="false" style="font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 0; padding: 12px 6px; min-width: 44px; cursor: pointer; color: #6B6157; text-decoration: none; text-underline-offset: 6px">EN</button></div>
 </nav>
 </header>
+  
 
 <section id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 120px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center">
 <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 28px">
