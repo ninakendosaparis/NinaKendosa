@@ -26,6 +26,18 @@ a{color:#2E2A25}a:hover{color:#9A5232}
   .site-header .nav-link {
     display: none;
   }
+  .footer-inner {
+    flex-direction: column;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .footer-inner > div,
+  .footer-inner nav {
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
 }
   
 </style>
@@ -94,7 +106,7 @@ a{color:#2E2A25}a:hover{color:#9A5232}
 </section>
 
 <footer id="suivre" style="background: #9A5232; color: #F7F1E8">
-<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-end">
+<div class="footer-inner" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-end">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <img src="images/logo-clair.svg" alt="Nina Kendosa Paris" style="width: 180px; height: auto; display: block; margin-bottom: 8px">
 <p style="margin: 0; font-size: 14px"><span data-t="contact">Contact : service.client@ninakendosa.com</span></p>
